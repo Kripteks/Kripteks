@@ -114,7 +114,7 @@
           <svg class="stat-icon" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.002 4.002 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/></svg>
           <span class="stat-label">Total Commits</span>
         </div>
-        <span class="stat-val">730</span>
+        <span class="stat-val">731</span>
       </div>
       <div class="stat-row">
         <div class="stat-left">
@@ -158,14 +158,14 @@
   <!-- Language Progress Bar -->
   <g transform="translate(415, 48)" clip-path="url(#bar-clip)">
     <rect width="380" height="8" fill="#24283b"/>
-    <rect x="0.00" y="0" width="276.57" height="8" fill="#7355dd" rx="0"/>
-            <rect x="276.57" y="0" width="18.33" height="8" fill="#663399" rx="0"/>
-            <rect x="294.90" y="0" width="11.68" height="8" fill="#00ADD8" rx="0"/>
-            <rect x="306.59" y="0" width="11.51" height="8" fill="#3178c6" rx="0"/>
-            <rect x="318.10" y="0" width="11.22" height="8" fill="#222c37" rx="0"/>
-            <rect x="329.31" y="0" width="9.77" height="8" fill="#f34b7d" rx="0"/>
-            <rect x="339.08" y="0" width="8.97" height="8" fill="#41b883" rx="0"/>
-            <rect x="348.05" y="0" width="8.76" height="8" fill="#0060ac" rx="0"/>
+    <rect x="0.00" y="0" width="280.94" height="8" fill="#7355dd" rx="0"/>
+            <rect x="280.94" y="0" width="17.90" height="8" fill="#663399" rx="0"/>
+            <rect x="298.84" y="0" width="11.11" height="8" fill="#00ADD8" rx="0"/>
+            <rect x="309.95" y="0" width="10.94" height="8" fill="#3178c6" rx="0"/>
+            <rect x="320.89" y="0" width="10.67" height="8" fill="#222c37" rx="0"/>
+            <rect x="331.56" y="0" width="9.29" height="8" fill="#f34b7d" rx="0"/>
+            <rect x="340.85" y="0" width="8.58" height="8" fill="#0060ac" rx="0"/>
+            <rect x="349.42" y="0" width="8.53" height="8" fill="#41b883" rx="0"/>
   </g>
 
   <!-- Languages List (2 columns) -->
@@ -180,8 +180,8 @@
             C#
           </div>
           <div class="lang-meta">
-            <span class="lang-size">6.73 MB</span>
-            <span class="lang-pct">72.78%</span>
+            <span class="lang-size">7.19 MB</span>
+            <span class="lang-pct">73.93%</span>
           </div>
         </div>
 
@@ -192,7 +192,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">291.0 kB</span>
-            <span class="lang-pct">3.07%</span>
+            <span class="lang-pct">2.92%</span>
           </div>
         </div>
 
@@ -203,18 +203,18 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">279.4 kB</span>
-            <span class="lang-pct">2.95%</span>
+            <span class="lang-pct">2.81%</span>
           </div>
         </div>
 
         <div class="lang-item">
           <div class="lang-name">
-            <span class="lang-dot" style="background:#41b883"></span>
-            Vue
+            <span class="lang-dot" style="background:#0060ac"></span>
+            XML
           </div>
           <div class="lang-meta">
-            <span class="lang-size">223.4 kB</span>
-            <span class="lang-pct">2.36%</span>
+            <span class="lang-size">224.7 kB</span>
+            <span class="lang-pct">2.26%</span>
           </div>
         </div>
         </div>
@@ -226,8 +226,8 @@
             CSS
           </div>
           <div class="lang-meta">
-            <span class="lang-size">456.7 kB</span>
-            <span class="lang-pct">4.82%</span>
+            <span class="lang-size">469.0 kB</span>
+            <span class="lang-pct">4.71%</span>
           </div>
         </div>
 
@@ -238,7 +238,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">286.7 kB</span>
-            <span class="lang-pct">3.03%</span>
+            <span class="lang-pct">2.88%</span>
           </div>
         </div>
 
@@ -249,18 +249,18 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">243.3 kB</span>
-            <span class="lang-pct">2.57%</span>
+            <span class="lang-pct">2.44%</span>
           </div>
         </div>
 
         <div class="lang-item">
           <div class="lang-name">
-            <span class="lang-dot" style="background:#0060ac"></span>
-            XML
+            <span class="lang-dot" style="background:#41b883"></span>
+            Vue
           </div>
           <div class="lang-meta">
-            <span class="lang-size">218.3 kB</span>
-            <span class="lang-pct">2.31%</span>
+            <span class="lang-size">223.4 kB</span>
+            <span class="lang-pct">2.24%</span>
           </div>
         </div>
         </div>
