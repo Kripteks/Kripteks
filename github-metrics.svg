@@ -128,14 +128,14 @@
           <svg class="stat-icon" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 1.5a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM0 8a8 8 0 1116 0A8 8 0 010 8zm9 3a1 1 0 11-2 0 1 1 0 012 0zm-.25-6.25a.75.75 0 00-1.5 0v3.5a.75.75 0 001.5 0v-3.5z"/></svg>
           <span class="stat-label">Issues Opened</span>
         </div>
-        <span class="stat-val">145</span>
+        <span class="stat-val">160</span>
       </div>
       <div class="stat-row">
         <div class="stat-left">
           <svg class="stat-icon" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.708A2.486 2.486 0 014.5 9h8V1.5z"/></svg>
           <span class="stat-label">Contributed To</span>
         </div>
-        <span class="stat-val">18 repos</span>
+        <span class="stat-val">17 repos</span>
       </div>
       <div class="stat-row">
         <div class="stat-left">
@@ -158,14 +158,14 @@
   <!-- Language Progress Bar -->
   <g transform="translate(415, 48)" clip-path="url(#bar-clip)">
     <rect width="380" height="8" fill="#24283b"/>
-    <rect x="0.00" y="0" width="283.25" height="8" fill="#7355dd" rx="0"/>
-            <rect x="283.25" y="0" width="18.36" height="8" fill="#663399" rx="0"/>
-            <rect x="301.61" y="0" width="10.59" height="8" fill="#00ADD8" rx="0"/>
-            <rect x="312.20" y="0" width="10.43" height="8" fill="#3178c6" rx="0"/>
-            <rect x="322.64" y="0" width="10.17" height="8" fill="#222c37" rx="0"/>
-            <rect x="332.81" y="0" width="9.19" height="8" fill="#0060ac" rx="0"/>
-            <rect x="341.99" y="0" width="8.86" height="8" fill="#f34b7d" rx="0"/>
-            <rect x="350.85" y="0" width="8.13" height="8" fill="#41b883" rx="0"/>
+    <rect x="0.00" y="0" width="283.39" height="8" fill="#7355dd" rx="0"/>
+            <rect x="283.39" y="0" width="18.30" height="8" fill="#663399" rx="0"/>
+            <rect x="301.69" y="0" width="10.54" height="8" fill="#00ADD8" rx="0"/>
+            <rect x="312.23" y="0" width="10.39" height="8" fill="#3178c6" rx="0"/>
+            <rect x="322.62" y="0" width="10.12" height="8" fill="#222c37" rx="0"/>
+            <rect x="332.74" y="0" width="9.15" height="8" fill="#0060ac" rx="0"/>
+            <rect x="341.89" y="0" width="8.82" height="8" fill="#f34b7d" rx="0"/>
+            <rect x="350.70" y="0" width="8.09" height="8" fill="#41b883" rx="0"/>
   </g>
 
   <!-- Languages List (2 columns) -->
@@ -180,8 +180,8 @@
             C#
           </div>
           <div class="lang-meta">
-            <span class="lang-size">7.60 MB</span>
-            <span class="lang-pct">74.54%</span>
+            <span class="lang-size">7.64 MB</span>
+            <span class="lang-pct">74.58%</span>
           </div>
         </div>
 
@@ -192,7 +192,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">291.0 kB</span>
-            <span class="lang-pct">2.79%</span>
+            <span class="lang-pct">2.77%</span>
           </div>
         </div>
 
@@ -203,7 +203,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">279.4 kB</span>
-            <span class="lang-pct">2.68%</span>
+            <span class="lang-pct">2.66%</span>
           </div>
         </div>
 
@@ -214,7 +214,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">243.3 kB</span>
-            <span class="lang-pct">2.33%</span>
+            <span class="lang-pct">2.32%</span>
           </div>
         </div>
         </div>
@@ -226,8 +226,8 @@
             CSS
           </div>
           <div class="lang-meta">
-            <span class="lang-size">504.5 kB</span>
-            <span class="lang-pct">4.83%</span>
+            <span class="lang-size">505.0 kB</span>
+            <span class="lang-pct">4.81%</span>
           </div>
         </div>
 
@@ -238,7 +238,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">286.7 kB</span>
-            <span class="lang-pct">2.75%</span>
+            <span class="lang-pct">2.73%</span>
           </div>
         </div>
 
@@ -249,7 +249,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">252.5 kB</span>
-            <span class="lang-pct">2.42%</span>
+            <span class="lang-pct">2.41%</span>
           </div>
         </div>
 
@@ -260,7 +260,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">223.4 kB</span>
-            <span class="lang-pct">2.14%</span>
+            <span class="lang-pct">2.13%</span>
           </div>
         </div>
         </div>
