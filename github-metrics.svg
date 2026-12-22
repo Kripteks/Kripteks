@@ -158,14 +158,14 @@
   <!-- Language Progress Bar -->
   <g transform="translate(415, 48)" clip-path="url(#bar-clip)">
     <rect width="380" height="8" fill="#24283b"/>
-    <rect x="0.00" y="0" width="282.81" height="8" fill="#7355dd" rx="0"/>
-            <rect x="282.81" y="0" width="18.26" height="8" fill="#663399" rx="0"/>
-            <rect x="301.07" y="0" width="10.63" height="8" fill="#00ADD8" rx="0"/>
-            <rect x="311.70" y="0" width="10.54" height="8" fill="#222c37" rx="0"/>
-            <rect x="322.24" y="0" width="10.47" height="8" fill="#3178c6" rx="0"/>
-            <rect x="332.70" y="0" width="8.89" height="8" fill="#f34b7d" rx="0"/>
-            <rect x="341.59" y="0" width="8.88" height="8" fill="#0060ac" rx="0"/>
-            <rect x="350.47" y="0" width="8.16" height="8" fill="#41b883" rx="0"/>
+    <rect x="0.00" y="0" width="286.65" height="8" fill="#7355dd" rx="0"/>
+            <rect x="286.65" y="0" width="18.50" height="8" fill="#663399" rx="0"/>
+            <rect x="305.15" y="0" width="10.77" height="8" fill="#00ADD8" rx="0"/>
+            <rect x="315.92" y="0" width="10.68" height="8" fill="#222c37" rx="0"/>
+            <rect x="326.61" y="0" width="10.46" height="8" fill="#3178c6" rx="0"/>
+            <rect x="337.07" y="0" width="9.01" height="8" fill="#f34b7d" rx="0"/>
+            <rect x="346.07" y="0" width="9.00" height="8" fill="#0060ac" rx="0"/>
+            <rect x="355.08" y="0" width="7.09" height="8" fill="#3572A5" rx="0"/>
   </g>
 
   <!-- Languages List (2 columns) -->
@@ -181,7 +181,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">7.56 MB</span>
-            <span class="lang-pct">74.42%</span>
+            <span class="lang-pct">75.43%</span>
           </div>
         </div>
 
@@ -192,7 +192,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">291.0 kB</span>
-            <span class="lang-pct">2.80%</span>
+            <span class="lang-pct">2.83%</span>
           </div>
         </div>
 
@@ -202,7 +202,7 @@
             TypeScript
           </div>
           <div class="lang-meta">
-            <span class="lang-size">286.7 kB</span>
+            <span class="lang-size">282.6 kB</span>
             <span class="lang-pct">2.75%</span>
           </div>
         </div>
@@ -214,7 +214,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">243.3 kB</span>
-            <span class="lang-pct">2.34%</span>
+            <span class="lang-pct">2.37%</span>
           </div>
         </div>
         </div>
@@ -227,7 +227,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">499.9 kB</span>
-            <span class="lang-pct">4.80%</span>
+            <span class="lang-pct">4.87%</span>
           </div>
         </div>
 
@@ -238,7 +238,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">288.6 kB</span>
-            <span class="lang-pct">2.77%</span>
+            <span class="lang-pct">2.81%</span>
           </div>
         </div>
 
@@ -249,18 +249,18 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">243.3 kB</span>
-            <span class="lang-pct">2.34%</span>
+            <span class="lang-pct">2.37%</span>
           </div>
         </div>
 
         <div class="lang-item">
           <div class="lang-name">
-            <span class="lang-dot" style="background:#41b883"></span>
-            Vue
+            <span class="lang-dot" style="background:#3572A5"></span>
+            Python
           </div>
           <div class="lang-meta">
-            <span class="lang-size">223.4 kB</span>
-            <span class="lang-pct">2.15%</span>
+            <span class="lang-size">191.6 kB</span>
+            <span class="lang-pct">1.87%</span>
           </div>
         </div>
         </div>
