@@ -114,7 +114,7 @@
           <svg class="stat-icon" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.002 4.002 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/></svg>
           <span class="stat-label">Total Commits</span>
         </div>
-        <span class="stat-val">760</span>
+        <span class="stat-val">762</span>
       </div>
       <div class="stat-row">
         <div class="stat-left">
@@ -158,14 +158,14 @@
   <!-- Language Progress Bar -->
   <g transform="translate(415, 48)" clip-path="url(#bar-clip)">
     <rect width="380" height="8" fill="#24283b"/>
-    <rect x="0.00" y="0" width="283.67" height="8" fill="#7355dd" rx="0"/>
-            <rect x="283.67" y="0" width="18.49" height="8" fill="#663399" rx="0"/>
-            <rect x="302.16" y="0" width="10.77" height="8" fill="#00ADD8" rx="0"/>
-            <rect x="312.92" y="0" width="10.68" height="8" fill="#222c37" rx="0"/>
-            <rect x="323.60" y="0" width="10.46" height="8" fill="#3178c6" rx="0"/>
-            <rect x="334.06" y="0" width="10.12" height="8" fill="#3572A5" rx="0"/>
-            <rect x="344.18" y="0" width="9.00" height="8" fill="#f34b7d" rx="0"/>
-            <rect x="353.18" y="0" width="9.00" height="8" fill="#0060ac" rx="0"/>
+    <rect x="0.00" y="0" width="283.59" height="8" fill="#7355dd" rx="0"/>
+            <rect x="283.59" y="0" width="18.45" height="8" fill="#663399" rx="0"/>
+            <rect x="302.04" y="0" width="10.95" height="8" fill="#222c37" rx="0"/>
+            <rect x="312.99" y="0" width="10.74" height="8" fill="#00ADD8" rx="0"/>
+            <rect x="323.73" y="0" width="10.43" height="8" fill="#3178c6" rx="0"/>
+            <rect x="334.16" y="0" width="10.10" height="8" fill="#3572A5" rx="0"/>
+            <rect x="344.26" y="0" width="8.98" height="8" fill="#f34b7d" rx="0"/>
+            <rect x="353.24" y="0" width="8.98" height="8" fill="#0060ac" rx="0"/>
   </g>
 
   <!-- Languages List (2 columns) -->
@@ -180,19 +180,19 @@
             C#
           </div>
           <div class="lang-meta">
-            <span class="lang-size">7.49 MB</span>
-            <span class="lang-pct">74.65%</span>
+            <span class="lang-size">7.50 MB</span>
+            <span class="lang-pct">74.63%</span>
           </div>
         </div>
 
         <div class="lang-item">
           <div class="lang-name">
-            <span class="lang-dot" style="background:#00ADD8"></span>
-            Go
+            <span class="lang-dot" style="background:#222c37"></span>
+            ShaderLab
           </div>
           <div class="lang-meta">
-            <span class="lang-size">291.0 kB</span>
-            <span class="lang-pct">2.83%</span>
+            <span class="lang-size">296.6 kB</span>
+            <span class="lang-pct">2.88%</span>
           </div>
         </div>
 
@@ -214,7 +214,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">243.3 kB</span>
-            <span class="lang-pct">2.37%</span>
+            <span class="lang-pct">2.36%</span>
           </div>
         </div>
         </div>
@@ -227,18 +227,18 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">499.9 kB</span>
-            <span class="lang-pct">4.87%</span>
+            <span class="lang-pct">4.86%</span>
           </div>
         </div>
 
         <div class="lang-item">
           <div class="lang-name">
-            <span class="lang-dot" style="background:#222c37"></span>
-            ShaderLab
+            <span class="lang-dot" style="background:#00ADD8"></span>
+            Go
           </div>
           <div class="lang-meta">
-            <span class="lang-size">288.6 kB</span>
-            <span class="lang-pct">2.81%</span>
+            <span class="lang-size">291.0 kB</span>
+            <span class="lang-pct">2.83%</span>
           </div>
         </div>
 
@@ -260,7 +260,7 @@
           </div>
           <div class="lang-meta">
             <span class="lang-size">243.3 kB</span>
-            <span class="lang-pct">2.37%</span>
+            <span class="lang-pct">2.36%</span>
           </div>
         </div>
         </div>
